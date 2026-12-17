@@ -1,0 +1,12 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-project-sessions"
+name = "Project Sessions"
+version = "0.1.0"
+contract = "1.21"
+description = "按项目查看历史会话，显示创建时间与最后修改时间，可设置最近时间范围或全部"
+authors = ["bricika"]
+license = "MIT"
+
+[[stores]]
+name = "session-window"
+scope = "global"

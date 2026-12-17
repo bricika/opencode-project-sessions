@@ -1,0 +1,43 @@
+{
+  "name": "opencode-project-sessions",
+  "version": "0.1.0",
+  "description": "OpenCode Desktop 插件：左侧栏按钮打开按项目分组的历史会话列表（显示创建时间与最后修改时间，可设置最近时间范围或全部）。",
+  "type": "module",
+  "license": "MIT",
+  "author": "bricika",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bricika/opencode-project-sessions.git"
+  },
+  "homepage": "https://github.com/bricika/opencode-project-sessions#readme",
+  "bugs": {
+    "url": "https://github.com/bricika/opencode-project-sessions/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "sessions",
+    "projects",
+    "history"
+  ],
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check:gui": "node --check gui/format.js && node --check gui/init.js",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run check:gui && npm test"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.6.0"
+  }
+}
