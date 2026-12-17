@@ -38,7 +38,7 @@ opencode plugin add github:bricika/opencode-project-sessions
 固定版本：
 
 ```powershell
-opencode plugin add github:bricika/opencode-project-sessions#v0.1.1
+opencode plugin add github:bricika/opencode-project-sessions#v0.1.2
 ```
 
 ### 本地目录安装（开发）
