@@ -5,7 +5,7 @@
 
 OpenCode Desktop（2.6.0+）的「项目会话」插件：左侧导航栏头部新增一个按钮，点击打开弹窗，按项目浏览全部历史会话，并显示每条会话的创建时间与最后修改时间。
 
-![项目会话弹窗](docs/images/hero.png)
+![项目会话弹窗](https://raw.githubusercontent.com/bricika/opencode-project-sessions/main/docs/images/hero.png)
 
 *弹窗左侧是有会话的项目列表（按最近会话时间倒序，显示项目名、路径、会话数），右侧是选中项目的会话列表与创建 / 修改时间*
 
@@ -32,7 +32,7 @@ opencode plugin add opencode-project-sessions
 
 手动加到全局 `~/.config/opencode/opencode.jsonc` 的 `plugins` 数组：`"opencode-project-sessions"`。
 
-或从 GitHub 安装（末尾可加 `#v0.1.2` 固定版本）：
+或从 GitHub 安装（末尾可加 `#v0.1.3` 固定版本）：
 
 ```powershell
 opencode plugin add github:bricika/opencode-project-sessions

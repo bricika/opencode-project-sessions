@@ -1,6 +1,6 @@
 {
   "name": "opencode-project-sessions",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "OpenCode Desktop 插件：左侧栏按钮打开按项目分组的历史会话列表（显示创建时间与最后修改时间，可设置最近时间范围或全部）。",
   "type": "module",
   "license": "MIT",
